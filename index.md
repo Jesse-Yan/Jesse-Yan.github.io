@@ -11,4 +11,5 @@ I am a CS graduate student at the University of Wisconsin-Madison, advised by Pr
 ### University of Wisconsin-Madison
 ```
 > Ph.D. in CS
+> B.S. in CS & DS
 ```
